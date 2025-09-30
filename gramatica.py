@@ -66,7 +66,6 @@ precedence = (
 )
 
 # Definición de la gramática
-# Definición de la gramática
 def p_instrucciones_lista(t):
     '''instrucciones    : instruccion instrucciones
                         | instruccion '''
