@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor Infija</title>
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+    <header>
+        <h1>Convertidor de Expresiones Infijas</h1>
+    </header>
+    <div class="contenido">
+        <label>Expresión infija:</label>
+        <input type="text" id="expresion" placeholder="Ej. A+B*C-D/E">
+        <button onclick="convertir()">Convertir</button>
+        
+        <div class="">
+            <p><strong>Infija:</strong> <span id="infija"></span></p>
+            <p><strong>Postfija:</strong> <span id="postfija"></span></p>
+            <p><strong>Prefija:</strong> <span id="prefija"></span></p>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
